@@ -9,7 +9,6 @@ PHP · SaaS · VPS automation · Telegram bots · Web & app development · Serve
 [![Website](https://img.shields.io/badge/Website-ip1.app-8a63ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ip1.app)
 [![Telegram](https://img.shields.io/badge/Telegram-@ip1app-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ip1app)
 [![Email](https://img.shields.io/badge/Email-ip%40ip1.app-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ip@ip1.app)
-[![GitHub](https://img.shields.io/badge/GitHub-ip1--app-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ip1-app)
 
 > 🇸🇦 [النسخة العربية ↓](#arabic)
 
@@ -41,9 +40,7 @@ A complete **PHP platform** to sell and manage **Hetzner Cloud VPS** subscriptio
 [![Repo](https://img.shields.io/github/stars/ip1-app/Hetzner-vps-Bot?style=social)](https://github.com/ip1-app/Hetzner-vps-Bot)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/ip1-app/Hetzner-vps-Bot/blob/main/LICENSE)
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
-[![Demo](https://img.shields.io/badge/Live_Demo-ip1.app%2Fdemo-8a63ff)](https://ip1.app/demo)
 
-> **Live demo:** [ip1.app/demo](https://ip1.app/demo) — browse plans, client login, and the full store experience.
 
 | Channel | Description |
 |---------|-------------|
@@ -169,9 +166,7 @@ PHP · SaaS · أتمتة VPS · بوتات Telegram · برمجة وتطوير 
 [![Repo](https://img.shields.io/github/stars/ip1-app/Hetzner-vps-Bot?style=social)](https://github.com/ip1-app/Hetzner-vps-Bot)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/ip1-app/Hetzner-vps-Bot/blob/main/LICENSE)
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
-[![Demo](https://img.shields.io/badge/Demo-ip1.app%2Fdemo-8a63ff)](https://ip1.app/demo)
 
-> **تجربة حية:** [ip1.app/demo](https://ip1.app/demo) — تصفّح الباقات، دخول العملاء، وتجربة المتجر كاملة.
 
 | القناة | الوصف |
 |--------|--------|
